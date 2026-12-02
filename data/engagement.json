@@ -4,7 +4,7 @@
   "discovery": "public profile API page 1, public profile API page 2, public profile API page 3",
   "profile": "https://suno.com/@p2n2",
   "catalogue_coverage": "Partial or unverified: Suno public pages are not guaranteed to expose every song",
-  "collected_at": "2026-12-01T09:57:56+00:00",
+  "collected_at": "2026-12-02T09:45:33+00:00",
   "songs_found": 43,
   "songs": [
     {
@@ -14,11 +14,24 @@
       "created_at": "2026-09-19T22:28:48.897Z",
       "comments": 17,
       "likes": 59,
-      "plays": 6391,
+      "plays": 6454,
       "image": "https://cdn2.suno.ai/00e8ddfa-9d89-4d1b-9222-4d30202de991.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 48
+      "delta_plays": 63
+    },
+    {
+      "id": "f404821c-9432-46c2-845a-c76eb4aac67b",
+      "title": "Ozymandias",
+      "url": "https://suno.com/song/f404821c-9432-46c2-845a-c76eb4aac67b",
+      "created_at": "2026-08-26T02:54:05.470Z",
+      "comments": 17,
+      "likes": 51,
+      "plays": 1066,
+      "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 5,
+      "delta_plays": 4
     },
     {
       "id": "483cf6a3-34d8-4669-8989-de448cca4ac1",
@@ -31,33 +44,20 @@
       "image": "https://cdn2.suno.ai/video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_cover_snapshot_0s_1793708389_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 15
-    },
-    {
-      "id": "f404821c-9432-46c2-845a-c76eb4aac67b",
-      "title": "Ozymandias",
-      "url": "https://suno.com/song/f404821c-9432-46c2-845a-c76eb4aac67b",
-      "created_at": "2026-08-26T02:54:05.470Z",
-      "comments": 16,
-      "likes": 46,
-      "plays": 1062,
-      "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
-      "delta_plays": 28
+      "delta_plays": 0
     },
     {
       "id": "ed1673a8-f0ed-4cdb-a115-3d027729821b",
       "title": "Тропинка к дому | The Path Home",
       "url": "https://suno.com/song/ed1673a8-f0ed-4cdb-a115-3d027729821b",
       "created_at": "2026-11-26T00:14:47.204Z",
-      "comments": 15,
-      "likes": 43,
-      "plays": 887,
+      "comments": 16,
+      "likes": 47,
+      "plays": 935,
       "image": "https://cdn2.suno.ai/video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_cover_snapshot_0s_1795654717_image.jpeg",
       "delta_comments": 1,
-      "delta_likes": 3,
-      "delta_plays": 104
+      "delta_likes": 4,
+      "delta_plays": 48
     },
     {
       "id": "4ebe236f-2c1f-481d-9666-d11e5155fac9",
@@ -66,11 +66,11 @@
       "created_at": "2026-11-09T01:08:40.203Z",
       "comments": 14,
       "likes": 31,
-      "plays": 354,
+      "plays": 355,
       "image": "https://cdn2.suno.ai/video_upload_d5a61697-50ab-427a-9603-362c843d9c59_video_upload_d5a61697-50ab-427a-9603-362c843d9c59_cover_snapshot_0s_1794190680_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 0
+      "delta_plays": 1
     },
     {
       "id": "f1051114-acac-4029-a2c5-ac663dfd2cef",
@@ -79,23 +79,23 @@
       "created_at": "2026-11-04T10:06:14.472Z",
       "comments": 10,
       "likes": 40,
-      "plays": 188,
+      "plays": 197,
       "image": "https://cdn2.suno.ai/video_upload_4e923fd4-a9fc-4c40-8cf0-63171f71b621_video_upload_4e923fd4-a9fc-4c40-8cf0-63171f71b621_cover_snapshot_0s_1793915902_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 0
+      "delta_plays": 9
     },
     {
       "id": "d6024f6b-2434-4769-9ba7-9dc216427244",
       "title": "Песня о дельфине | The Dolphin Song",
       "url": "https://suno.com/song/d6024f6b-2434-4769-9ba7-9dc216427244",
       "created_at": "2026-09-16T21:46:45.345Z",
-      "comments": 8,
-      "likes": 38,
+      "comments": 9,
+      "likes": 39,
       "plays": 213,
       "image": "https://cdn2.suno.ai/video_upload_0c933171-10cd-42bf-965d-8220da8998c7_video_upload_0c933171-10cd-42bf-965d-8220da8998c7_cover_snapshot_0s_1794443604_image.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_comments": 1,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -117,11 +117,11 @@
       "url": "https://suno.com/song/df68b244-4b36-4e30-8573-385771bdba59",
       "created_at": "2026-09-13T12:38:33.009Z",
       "comments": 7,
-      "likes": 32,
+      "likes": 33,
       "plays": 2361,
       "image": "https://cdn2.suno.ai/video_upload_05872090-369c-4841-a1a7-3f6852abeb38_video_upload_05872090-369c-4841-a1a7-3f6852abeb38_cover_snapshot_0s_1793916110_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -147,7 +147,7 @@
       "plays": 852,
       "image": "https://cdn2.suno.ai/video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_cover_snapshot_0s_1792919228_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -173,8 +173,8 @@
       "plays": 175,
       "image": "https://cdn2.suno.ai/video_gen_e4b82cb2-1bd8-4327-a521-d28318096b9b_video_upload_e4b82cb2-1bd8-4327-a521-d28318096b9b_cover_snapshot_0s_1792790869_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 8
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "125b2fae-4cec-400b-a647-bf0f6d482101",
@@ -200,7 +200,7 @@
       "image": "https://cdn2.suno.ai/ab85053a-ba8c-4c12-bd94-2fee69fe6541.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "ead7bb84-6098-4e45-9219-cc3bd67422e6",
@@ -222,11 +222,11 @@
       "created_at": "2026-10-08T23:25:20.719Z",
       "comments": 4,
       "likes": 28,
-      "plays": 1295,
+      "plays": 1301,
       "image": "https://cdn2.suno.ai/c2ff1f03-e28f-4c11-804a-022a05d45feb_397d7f7d.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 2
+      "delta_likes": 0,
+      "delta_plays": 6
     },
     {
       "id": "852ad401-469c-43a6-b3d9-2ba889eeea51",
@@ -247,12 +247,12 @@
       "url": "https://suno.com/song/0bb947fb-2b8c-48e5-b48c-d43fa3b88453",
       "created_at": "2026-10-11T15:10:56.221Z",
       "comments": 4,
-      "likes": 17,
-      "plays": 98,
+      "likes": 18,
+      "plays": 112,
       "image": "https://cdn2.suno.ai/d2b08b09-8b2d-479c-b2f1-dcb52823eb7c.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 0
+      "delta_likes": 1,
+      "delta_plays": 14
     },
     {
       "id": "c925239f-ac37-455f-ad8c-06050c2b07e3",
@@ -268,17 +268,30 @@
       "delta_plays": 0
     },
     {
+      "id": "56cdbe52-6e02-4a05-a4a7-346a16ddf815",
+      "title": "Ирония нашей судьбы | The Irony of Our Fate",
+      "url": "https://suno.com/song/56cdbe52-6e02-4a05-a4a7-346a16ddf815",
+      "created_at": "2026-12-02T02:39:14.821Z",
+      "comments": 4,
+      "likes": 7,
+      "plays": 62,
+      "image": "https://cdn2.suno.ai/56cdbe52-6e02-4a05-a4a7-346a16ddf815_66249718.jpeg",
+      "delta_comments": null,
+      "delta_likes": null,
+      "delta_plays": null
+    },
+    {
       "id": "494a403d-562f-4fd7-963a-f05b2df30edc",
       "title": "Unsaid. AI Drama",
       "url": "https://suno.com/song/494a403d-562f-4fd7-963a-f05b2df30edc",
       "created_at": "2026-08-22T23:53:37.331Z",
       "comments": 3,
-      "likes": 30,
-      "plays": 2171,
+      "likes": 32,
+      "plays": 2178,
       "image": "https://cdn2.suno.ai/video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_cover_snapshot_0s_1794443784_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 4
+      "delta_likes": 2,
+      "delta_plays": 7
     },
     {
       "id": "e442b062-c9a6-4842-806e-004650751435",
@@ -338,11 +351,11 @@
       "url": "https://suno.com/song/ee818f32-2fd7-4ce1-bd5f-581268e842e8",
       "created_at": "2026-10-05T09:17:14.699Z",
       "comments": 2,
-      "likes": 29,
+      "likes": 30,
       "plays": 209,
       "image": "https://cdn2.suno.ai/77f96be7-7af4-4240-b5bc-d6d9eb8b0ef8.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -352,11 +365,11 @@
       "created_at": "2026-09-08T10:56:23.935Z",
       "comments": 2,
       "likes": 16,
-      "plays": 594,
+      "plays": 595,
       "image": "https://cdn2.suno.ai/0bd3a167-930f-476d-a3ad-db656b5330fb_5a654a7b.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 0
+      "delta_plays": 1
     },
     {
       "id": "bda7adec-d581-4bdc-a680-1f11c3794cde",
@@ -381,8 +394,8 @@
       "plays": 184,
       "image": "https://cdn2.suno.ai/ca23dde9-c3ab-4e2f-aea6-0466f0bddbbd.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 8
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "ea3cd02d-3cf4-4888-bee2-b625f6c16095",
@@ -468,12 +481,12 @@
       "url": "https://suno.com/song/f8d03603-cc34-4c13-b3c0-4d878a346790",
       "created_at": "2026-11-22T23:31:01.006Z",
       "comments": 0,
-      "likes": 33,
+      "likes": 34,
       "plays": 190,
       "image": "https://cdn2.suno.ai/8f46f7f1-2249-4759-8a58-2c609c2ae179.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 9
+      "delta_likes": 1,
+      "delta_plays": 0
     },
     {
       "id": "c68836df-cfb3-43ac-b62a-f54b2f452a1b",
@@ -482,11 +495,11 @@
       "created_at": "2026-10-24T19:06:41.795Z",
       "comments": 0,
       "likes": 24,
-      "plays": 1209,
+      "plays": 1210,
       "image": "https://cdn2.suno.ai/video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_cover_snapshot_0s_1792873375_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 0
+      "delta_likes": 0,
+      "delta_plays": 1
     },
     {
       "id": "cad766ea-7f71-4c11-b916-b7a38cc4f0e6",
@@ -498,7 +511,7 @@
       "plays": 137,
       "image": "https://cdn2.suno.ai/034f594c-c782-4fd9-b45f-8efc96270d03.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -523,19 +536,6 @@
       "likes": 4,
       "plays": 158,
       "image": "https://cdn2.suno.ai/e7fe315d-62e7-4f38-a182-4ddf86f51b68_9ddb0285.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 0
-    },
-    {
-      "id": "6be08a2d-917c-4ab1-9476-1f6bfb6478be",
-      "title": "Ashes in my shoes (Cover)",
-      "url": "https://suno.com/song/6be08a2d-917c-4ab1-9476-1f6bfb6478be",
-      "created_at": "2026-08-23T22:01:08.573Z",
-      "comments": 0,
-      "likes": 2,
-      "plays": 359,
-      "image": "https://cdn2.suno.ai/fb51ebb1-42fa-4026-b95b-d08de40ca930.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
       "delta_plays": 0
