@@ -4,7 +4,7 @@
   "discovery": "public profile API page 1, public profile API page 2, public profile API page 3",
   "profile": "https://suno.com/@p2n2",
   "catalogue_coverage": "Partial or unverified: Suno public pages are not guaranteed to expose every song",
-  "collected_at": "2026-12-04T06:47:23+00:00",
+  "collected_at": "2026-12-04T15:59:00+00:00",
   "songs_found": 45,
   "songs": [
     {
@@ -16,9 +16,9 @@
       "likes": 54,
       "plays": 1104,
       "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
-      "delta_comments": 2,
-      "delta_likes": 3,
-      "delta_plays": 38
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "0b9daae7-25d3-4369-a8ab-25e12c288602",
@@ -27,11 +27,11 @@
       "created_at": "2026-09-19T22:28:48.897Z",
       "comments": 17,
       "likes": 61,
-      "plays": 6539,
+      "plays": 6572,
       "image": "https://cdn2.suno.ai/00e8ddfa-9d89-4d1b-9222-4d30202de991.jpeg",
       "delta_comments": 0,
-      "delta_likes": 2,
-      "delta_plays": 85
+      "delta_likes": 0,
+      "delta_plays": 33
     },
     {
       "id": "ed1673a8-f0ed-4cdb-a115-3d027729821b",
@@ -40,11 +40,11 @@
       "created_at": "2026-11-26T00:14:47.204Z",
       "comments": 17,
       "likes": 48,
-      "plays": 966,
+      "plays": 968,
       "image": "https://cdn2.suno.ai/video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_cover_snapshot_0s_1795654717_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
-      "delta_plays": 31
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 2
     },
     {
       "id": "483cf6a3-34d8-4669-8989-de448cca4ac1",
@@ -95,7 +95,7 @@
       "plays": 213,
       "image": "https://cdn2.suno.ai/video_upload_0c933171-10cd-42bf-965d-8220da8998c7_video_upload_0c933171-10cd-42bf-965d-8220da8998c7_cover_snapshot_0s_1794443604_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -105,11 +105,11 @@
       "created_at": "2026-09-07T23:50:28.376Z",
       "comments": 8,
       "likes": 20,
-      "plays": 467,
+      "plays": 475,
       "image": "https://cdn2.suno.ai/f43e135a-307d-4066-ae99-ac7cfc67312c_0d6ef2d5.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 17
+      "delta_plays": 8
     },
     {
       "id": "d6fd78a7-182a-4a50-b2cd-1adf033c5dc1",
@@ -117,12 +117,12 @@
       "url": "https://suno.com/song/d6fd78a7-182a-4a50-b2cd-1adf033c5dc1",
       "created_at": "2026-12-03T03:54:04.921Z",
       "comments": 8,
-      "likes": 17,
-      "plays": 140,
+      "likes": 19,
+      "plays": 148,
       "image": "https://cdn2.suno.ai/video_upload_1f8e10fd-f1c8-420c-ac54-c5e82e7b788b_video_upload_1f8e10fd-f1c8-420c-ac54-c5e82e7b788b_cover_snapshot_0s_1796320996_image.jpeg",
-      "delta_comments": null,
-      "delta_likes": null,
-      "delta_plays": null
+      "delta_comments": 0,
+      "delta_likes": 2,
+      "delta_plays": 8
     },
     {
       "id": "df68b244-4b36-4e30-8573-385771bdba59",
@@ -131,10 +131,10 @@
       "created_at": "2026-09-13T12:38:33.009Z",
       "comments": 7,
       "likes": 34,
-      "plays": 2362,
+      "plays": 2363,
       "image": "https://cdn2.suno.ai/video_upload_05872090-369c-4841-a1a7-3f6852abeb38_video_upload_05872090-369c-4841-a1a7-3f6852abeb38_cover_snapshot_0s_1793916110_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 1
     },
     {
@@ -148,7 +148,7 @@
       "image": "https://cdn2.suno.ai/video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_cover_snapshot_0s_1793240249_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 0
     },
     {
       "id": "5602899c-9742-4fd1-9dfa-f1da55119983",
@@ -196,11 +196,11 @@
       "created_at": "2026-12-02T02:39:14.821Z",
       "comments": 6,
       "likes": 16,
-      "plays": 201,
+      "plays": 205,
       "image": "https://cdn2.suno.ai/video_upload_5582866c-5263-4166-892c-39c80f1c6b92_video_upload_5582866c-5263-4166-892c-39c80f1c6b92_cover_snapshot_0s_1796220131_image.jpeg",
-      "delta_comments": 2,
-      "delta_likes": 9,
-      "delta_plays": 139
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 4
     },
     {
       "id": "125b2fae-4cec-400b-a647-bf0f6d482101",
@@ -213,7 +213,7 @@
       "image": "https://cdn2.suno.ai/125b2fae-4cec-400b-a647-bf0f6d482101_9a63a75e.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 0
     },
     {
       "id": "93ebd212-ec3f-4204-aec9-2f3e0f369c30",
@@ -226,7 +226,7 @@
       "image": "https://cdn2.suno.ai/ab85053a-ba8c-4c12-bd94-2fee69fe6541.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 7
+      "delta_plays": 0
     },
     {
       "id": "494a403d-562f-4fd7-963a-f05b2df30edc",
@@ -235,11 +235,11 @@
       "created_at": "2026-08-22T23:53:37.331Z",
       "comments": 4,
       "likes": 33,
-      "plays": 2186,
+      "plays": 2187,
       "image": "https://cdn2.suno.ai/video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_cover_snapshot_0s_1794443784_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
-      "delta_plays": 8
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 1
     },
     {
       "id": "ead7bb84-6098-4e45-9219-cc3bd67422e6",
@@ -261,11 +261,11 @@
       "created_at": "2026-10-08T23:25:20.719Z",
       "comments": 4,
       "likes": 28,
-      "plays": 1310,
+      "plays": 1316,
       "image": "https://cdn2.suno.ai/c2ff1f03-e28f-4c11-804a-022a05d45feb_397d7f7d.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 9
+      "delta_plays": 6
     },
     {
       "id": "852ad401-469c-43a6-b3d9-2ba889eeea51",
@@ -304,7 +304,7 @@
       "image": "https://cdn2.suno.ai/c925239f-ac37-455f-ad8c-06050c2b07e3_0c15fe16.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 0
     },
     {
       "id": "e442b062-c9a6-4842-806e-004650751435",
@@ -369,7 +369,7 @@
       "image": "https://cdn2.suno.ai/77f96be7-7af4-4240-b5bc-d6d9eb8b0ef8.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 7
+      "delta_plays": 0
     },
     {
       "id": "0bd3a167-930f-476d-a3ad-db656b5330fb",
@@ -447,7 +447,7 @@
       "image": "https://cdn2.suno.ai/video_upload_5348c84f-2f97-41fb-886d-c00e78bca5e9_video_upload_5348c84f-2f97-41fb-886d-c00e78bca5e9_cover_snapshot_0s_1786930186_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "2cc28417-6f76-4b51-b06b-04a4fe9f47fc",
@@ -499,7 +499,7 @@
       "image": "https://cdn2.suno.ai/8f46f7f1-2249-4759-8a58-2c609c2ae179.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 0
     },
     {
       "id": "c68836df-cfb3-43ac-b62a-f54b2f452a1b",
@@ -536,9 +536,9 @@
       "likes": 16,
       "plays": 76,
       "image": "https://cdn2.suno.ai/5bd70206-38c9-42ef-9e6b-1879c63973fd_c6f9b702.jpeg",
-      "delta_comments": null,
-      "delta_likes": null,
-      "delta_plays": null
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "3c405289-76df-4ef3-bb60-315ffd91da7e",
