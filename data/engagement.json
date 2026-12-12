@@ -4,21 +4,21 @@
   "discovery": "public profile API page 1, public profile API page 2, public profile API page 3",
   "profile": "https://suno.com/@p2n2",
   "catalogue_coverage": "Partial or unverified: Suno public pages are not guaranteed to expose every song",
-  "collected_at": "2026-12-11T00:13:50+00:00",
-  "songs_found": 55,
+  "collected_at": "2026-12-12T00:32:28+00:00",
+  "songs_found": 56,
   "songs": [
     {
       "id": "ed1673a8-f0ed-4cdb-a115-3d027729821b",
       "title": "Тропинка к дому | The Path Home",
       "url": "https://suno.com/song/ed1673a8-f0ed-4cdb-a115-3d027729821b",
       "created_at": "2026-11-26T00:14:47.204Z",
-      "comments": 23,
-      "likes": 73,
-      "plays": 2559,
+      "comments": 24,
+      "likes": 79,
+      "plays": 3195,
       "image": "https://cdn2.suno.ai/video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_cover_snapshot_0s_1795654717_image.jpeg",
       "delta_comments": 1,
       "delta_likes": 6,
-      "delta_plays": 568
+      "delta_plays": 636
     },
     {
       "id": "f404821c-9432-46c2-845a-c76eb4aac67b",
@@ -27,11 +27,11 @@
       "created_at": "2026-08-26T02:54:05.470Z",
       "comments": 19,
       "likes": 60,
-      "plays": 1157,
+      "plays": 1167,
       "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 2
+      "delta_plays": 10
     },
     {
       "id": "0b9daae7-25d3-4369-a8ab-25e12c288602",
@@ -39,12 +39,12 @@
       "url": "https://suno.com/song/0b9daae7-25d3-4369-a8ab-25e12c288602",
       "created_at": "2026-09-19T22:28:48.897Z",
       "comments": 18,
-      "likes": 63,
-      "plays": 6901,
+      "likes": 62,
+      "plays": 6938,
       "image": "https://cdn2.suno.ai/00e8ddfa-9d89-4d1b-9222-4d30202de991.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 20
+      "delta_likes": -1,
+      "delta_plays": 37
     },
     {
       "id": "483cf6a3-34d8-4669-8989-de448cca4ac1",
@@ -53,11 +53,11 @@
       "created_at": "2026-11-01T18:10:33.713Z",
       "comments": 17,
       "likes": 36,
-      "plays": 297,
+      "plays": 302,
       "image": "https://cdn2.suno.ai/video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_cover_snapshot_0s_1793708389_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 5
     },
     {
       "id": "4ebe236f-2c1f-481d-9666-d11e5155fac9",
@@ -66,11 +66,24 @@
       "created_at": "2026-11-09T01:08:40.203Z",
       "comments": 14,
       "likes": 31,
-      "plays": 368,
+      "plays": 382,
       "image": "https://cdn2.suno.ai/video_upload_d5a61697-50ab-427a-9603-362c843d9c59_video_upload_d5a61697-50ab-427a-9603-362c843d9c59_cover_snapshot_0s_1794190680_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 3
+      "delta_plays": 14
+    },
+    {
+      "id": "56cdbe52-6e02-4a05-a4a7-346a16ddf815",
+      "title": "Ирония нашей судьбы | The Irony of Our Fate",
+      "url": "https://suno.com/song/56cdbe52-6e02-4a05-a4a7-346a16ddf815",
+      "created_at": "2026-12-02T02:39:14.821Z",
+      "comments": 12,
+      "likes": 31,
+      "plays": 355,
+      "image": "https://cdn2.suno.ai/video_upload_5582866c-5263-4166-892c-39c80f1c6b92_video_upload_5582866c-5263-4166-892c-39c80f1c6b92_cover_snapshot_0s_1796220131_image.jpeg",
+      "delta_comments": 2,
+      "delta_likes": 1,
+      "delta_plays": 27
     },
     {
       "id": "bbd7b273-ccc5-465b-a22f-f242cebac715",
@@ -78,11 +91,11 @@
       "url": "https://suno.com/song/bbd7b273-ccc5-465b-a22f-f242cebac715",
       "created_at": "2026-10-10T21:21:14.475Z",
       "comments": 11,
-      "likes": 35,
+      "likes": 34,
       "plays": 1234,
       "image": "https://cdn2.suno.ai/bbd7b273-ccc5-465b-a22f-f242cebac715_36ed25e9.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": -1,
       "delta_plays": 0
     },
     {
@@ -91,12 +104,12 @@
       "url": "https://suno.com/song/d6024f6b-2434-4769-9ba7-9dc216427244",
       "created_at": "2026-09-16T21:46:45.345Z",
       "comments": 10,
-      "likes": 42,
-      "plays": 235,
+      "likes": 44,
+      "plays": 251,
       "image": "https://cdn2.suno.ai/video_upload_0c933171-10cd-42bf-965d-8220da8998c7_video_upload_0c933171-10cd-42bf-965d-8220da8998c7_cover_snapshot_0s_1794443604_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 0
+      "delta_likes": 2,
+      "delta_plays": 16
     },
     {
       "id": "f1051114-acac-4029-a2c5-ac663dfd2cef",
@@ -112,30 +125,17 @@
       "delta_plays": 0
     },
     {
-      "id": "56cdbe52-6e02-4a05-a4a7-346a16ddf815",
-      "title": "Ирония нашей судьбы | The Irony of Our Fate",
-      "url": "https://suno.com/song/56cdbe52-6e02-4a05-a4a7-346a16ddf815",
-      "created_at": "2026-12-02T02:39:14.821Z",
-      "comments": 10,
-      "likes": 30,
-      "plays": 328,
-      "image": "https://cdn2.suno.ai/video_upload_5582866c-5263-4166-892c-39c80f1c6b92_video_upload_5582866c-5263-4166-892c-39c80f1c6b92_cover_snapshot_0s_1796220131_image.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 28
-    },
-    {
       "id": "dd0da4e0-2f2c-403d-b977-8486967a96ce",
       "title": "Shadow",
       "url": "https://suno.com/song/dd0da4e0-2f2c-403d-b977-8486967a96ce",
       "created_at": "2026-12-06T01:00:21.029Z",
       "comments": 9,
       "likes": 20,
-      "plays": 771,
+      "plays": 805,
       "image": "https://cdn2.suno.ai/video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_cover_snapshot_0s_1796685062_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 29
+      "delta_likes": 0,
+      "delta_plays": 34
     },
     {
       "id": "d6fd78a7-182a-4a50-b2cd-1adf033c5dc1",
@@ -145,10 +145,10 @@
       "comments": 8,
       "likes": 28,
       "plays": 248,
-      "image": "https://cdn2.suno.ai/video_upload_1f8e10fd-f1c8-420c-ac54-c5e82e7b788b_video_upload_1f8e10fd-f1c8-420c-ac54-c5e82e7b788b_cover_snapshot_0s_1796320996_image.jpeg",
+      "image": "https://cdn2.suno.ai/video_upload_22103ca9-2b0c-4449-a904-737bec00e508_video_upload_22103ca9-2b0c-4449-a904-737bec00e508_cover_snapshot_0s_1797025536_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 18
+      "delta_plays": 0
     },
     {
       "id": "f43e135a-307d-4066-ae99-ac7cfc67312c",
@@ -157,7 +157,7 @@
       "created_at": "2026-09-07T23:50:28.376Z",
       "comments": 8,
       "likes": 24,
-      "plays": 500,
+      "plays": 502,
       "image": "https://cdn2.suno.ai/f43e135a-307d-4066-ae99-ac7cfc67312c_0d6ef2d5.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
@@ -170,11 +170,11 @@
       "created_at": "2026-09-13T12:38:33.009Z",
       "comments": 7,
       "likes": 35,
-      "plays": 2401,
+      "plays": 2423,
       "image": "https://cdn2.suno.ai/video_upload_05872090-369c-4841-a1a7-3f6852abeb38_video_upload_05872090-369c-4841-a1a7-3f6852abeb38_cover_snapshot_0s_1793916110_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 18
+      "delta_plays": 22
     },
     {
       "id": "ecbe2a65-cfd9-40d4-b948-07cbf70a8316",
@@ -183,11 +183,11 @@
       "created_at": "2026-08-22T15:10:27.635Z",
       "comments": 7,
       "likes": 31,
-      "plays": 530,
+      "plays": 535,
       "image": "https://cdn2.suno.ai/video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_cover_snapshot_0s_1793240249_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 5
     },
     {
       "id": "ee1262ed-641b-4c84-a088-50a438b9ae62",
@@ -195,11 +195,11 @@
       "url": "https://suno.com/song/ee1262ed-641b-4c84-a088-50a438b9ae62",
       "created_at": "2026-09-10T10:24:20.867Z",
       "comments": 7,
-      "likes": 24,
+      "likes": 25,
       "plays": 253,
       "image": "https://cdn2.suno.ai/video_upload_cfee46cf-bd07-4c8d-be9d-ee393b4084e0_video_upload_cfee46cf-bd07-4c8d-be9d-ee393b4084e0_cover_snapshot_0s_1796793869_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -211,22 +211,22 @@
       "likes": 12,
       "plays": 260,
       "image": "https://cdn2.suno.ai/56a2bc2d-8e0a-44da-83b8-69157bcf0ddf.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
+      "delta_comments": 0,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
       "id": "5602899c-9742-4fd1-9dfa-f1da55119983",
-      "title": ": : snail x сonst мenu",
+      "title": ": : space snail x сonst мenu",
       "url": "https://suno.com/song/5602899c-9742-4fd1-9dfa-f1da55119983",
       "created_at": "2026-10-25T08:12:56.889Z",
       "comments": 6,
       "likes": 30,
-      "plays": 865,
+      "plays": 870,
       "image": "https://cdn2.suno.ai/video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_cover_snapshot_0s_1792919228_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 5
     },
     {
       "id": "449f1f02-f02f-4a8b-86d4-164d19fe5cc1",
@@ -234,11 +234,11 @@
       "url": "https://suno.com/song/449f1f02-f02f-4a8b-86d4-164d19fe5cc1",
       "created_at": "2026-10-13T12:33:07.964Z",
       "comments": 6,
-      "likes": 28,
+      "likes": 27,
       "plays": 171,
       "image": "https://cdn2.suno.ai/b154b073-38bf-4dfd-bc11-97a147189eef.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": -1,
       "delta_plays": 0
     },
     {
@@ -268,17 +268,30 @@
       "delta_plays": 0
     },
     {
+      "id": "5534856c-b46b-460c-bfd6-933c0dfd53af",
+      "title": "Fly My Arrow",
+      "url": "https://suno.com/song/5534856c-b46b-460c-bfd6-933c0dfd53af",
+      "created_at": "2026-12-11T00:51:07.538Z",
+      "comments": 6,
+      "likes": 12,
+      "plays": 94,
+      "image": "https://cdn2.suno.ai/video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_cover_snapshot_0s_1797029753_image.jpeg",
+      "delta_comments": null,
+      "delta_likes": null,
+      "delta_plays": null
+    },
+    {
       "id": "aaae1608-b05a-463a-9a61-66b3729598f6",
       "title": "Feel Di Tempericha Rise",
       "url": "https://suno.com/song/aaae1608-b05a-463a-9a61-66b3729598f6",
       "created_at": "2026-12-06T00:29:20.390Z",
       "comments": 5,
       "likes": 29,
-      "plays": 79,
+      "plays": 87,
       "image": "https://cdn2.suno.ai/video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_cover_snapshot_0s_1796684151_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
-      "delta_plays": 0
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 8
     },
     {
       "id": "125b2fae-4cec-400b-a647-bf0f6d482101",
@@ -286,11 +299,11 @@
       "url": "https://suno.com/song/125b2fae-4cec-400b-a647-bf0f6d482101",
       "created_at": "2026-09-29T22:44:11.530Z",
       "comments": 5,
-      "likes": 25,
+      "likes": 24,
       "plays": 171,
       "image": "https://cdn2.suno.ai/125b2fae-4cec-400b-a647-bf0f6d482101_9a63a75e.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": -1,
       "delta_plays": 0
     },
     {
@@ -300,11 +313,11 @@
       "created_at": "2026-09-12T03:52:57.216Z",
       "comments": 5,
       "likes": 23,
-      "plays": 1206,
+      "plays": 1209,
       "image": "https://cdn2.suno.ai/ab85053a-ba8c-4c12-bd94-2fee69fe6541.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 2
+      "delta_plays": 3
     },
     {
       "id": "494a403d-562f-4fd7-963a-f05b2df30edc",
@@ -313,11 +326,11 @@
       "created_at": "2026-08-22T23:53:37.331Z",
       "comments": 4,
       "likes": 33,
-      "plays": 2230,
+      "plays": 2247,
       "image": "https://cdn2.suno.ai/video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_cover_snapshot_0s_1794443784_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 5
+      "delta_plays": 17
     },
     {
       "id": "ead7bb84-6098-4e45-9219-cc3bd67422e6",
@@ -325,12 +338,12 @@
       "url": "https://suno.com/song/ead7bb84-6098-4e45-9219-cc3bd67422e6",
       "created_at": "2026-09-26T21:11:19.884Z",
       "comments": 4,
-      "likes": 29,
-      "plays": 660,
+      "likes": 28,
+      "plays": 668,
       "image": "https://cdn2.suno.ai/ead7bb84-6098-4e45-9219-cc3bd67422e6_a5fa1eb3.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 1
+      "delta_likes": -1,
+      "delta_plays": 8
     },
     {
       "id": "c2ff1f03-e28f-4c11-804a-022a05d45feb",
@@ -338,12 +351,12 @@
       "url": "https://suno.com/song/c2ff1f03-e28f-4c11-804a-022a05d45feb",
       "created_at": "2026-10-08T23:25:20.719Z",
       "comments": 4,
-      "likes": 28,
-      "plays": 1380,
+      "likes": 27,
+      "plays": 1391,
       "image": "https://cdn2.suno.ai/c2ff1f03-e28f-4c11-804a-022a05d45feb_397d7f7d.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 4
+      "delta_likes": -1,
+      "delta_plays": 11
     },
     {
       "id": "0fcb527a-9d23-4a4a-be5c-0cca0ef70ac7",
@@ -398,6 +411,19 @@
       "delta_plays": 0
     },
     {
+      "id": "592a0052-c631-4908-86ff-6e8e24f2b9bd",
+      "title": "Wa We Choo",
+      "url": "https://suno.com/song/592a0052-c631-4908-86ff-6e8e24f2b9bd",
+      "created_at": "2026-08-31T16:36:42.766Z",
+      "comments": 4,
+      "likes": 17,
+      "plays": 145,
+      "image": "https://cdn2.suno.ai/video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_cover_snapshot_0s_1796692347_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 1,
+      "delta_plays": 17
+    },
+    {
       "id": "6800819e-9647-4a80-aac8-a12a66dd25d2",
       "title": "°Under My Skin | rmx",
       "url": "https://suno.com/song/6800819e-9647-4a80-aac8-a12a66dd25d2",
@@ -443,24 +469,11 @@
       "created_at": "2026-09-12T23:23:28.259Z",
       "comments": 3,
       "likes": 22,
-      "plays": 584,
+      "plays": 586,
       "image": "https://cdn2.suno.ai/4e37ff63-322a-4aae-b388-47b92bd1a4b0.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
       "delta_plays": 2
-    },
-    {
-      "id": "592a0052-c631-4908-86ff-6e8e24f2b9bd",
-      "title": "Wa We Choo",
-      "url": "https://suno.com/song/592a0052-c631-4908-86ff-6e8e24f2b9bd",
-      "created_at": "2026-08-31T16:36:42.766Z",
-      "comments": 3,
-      "likes": 16,
-      "plays": 128,
-      "image": "https://cdn2.suno.ai/video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_cover_snapshot_0s_1796692347_image.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 39
     },
     {
       "id": "e6c44ada-326e-4494-8011-adc6b636be42",
@@ -469,11 +482,11 @@
       "created_at": "2026-08-23T15:05:41.477Z",
       "comments": 3,
       "likes": 10,
-      "plays": 326,
+      "plays": 329,
       "image": "https://cdn2.suno.ai/e6c44ada-326e-4494-8011-adc6b636be42_61aec338.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 3
     },
     {
       "id": "a5e4a862-2c1b-42b8-a67a-8623e196eeb9",
@@ -494,12 +507,12 @@
       "url": "https://suno.com/song/ee818f32-2fd7-4ce1-bd5f-581268e842e8",
       "created_at": "2026-10-05T09:17:14.699Z",
       "comments": 2,
-      "likes": 30,
-      "plays": 216,
+      "likes": 29,
+      "plays": 224,
       "image": "https://cdn2.suno.ai/77f96be7-7af4-4240-b5bc-d6d9eb8b0ef8.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 0
+      "delta_likes": -1,
+      "delta_plays": 8
     },
     {
       "id": "0bd3a167-930f-476d-a3ad-db656b5330fb",
@@ -508,11 +521,11 @@
       "created_at": "2026-09-08T10:56:23.935Z",
       "comments": 2,
       "likes": 16,
-      "plays": 617,
+      "plays": 623,
       "image": "https://cdn2.suno.ai/0bd3a167-930f-476d-a3ad-db656b5330fb_5a654a7b.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 2
+      "delta_plays": 6
     },
     {
       "id": "bda7adec-d581-4bdc-a680-1f11c3794cde",
@@ -547,11 +560,11 @@
       "created_at": "2026-08-31T20:23:24.783Z",
       "comments": 2,
       "likes": 12,
-      "plays": 783,
+      "plays": 786,
       "image": "https://cdn2.suno.ai/ea3cd02d-3cf4-4888-bee2-b625f6c16095_59b64f8a.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 0
+      "delta_plays": 3
     },
     {
       "id": "c96d4ec9-c3ef-44d6-8578-a99d75dd85b2",
@@ -585,12 +598,12 @@
       "url": "https://suno.com/song/bbcd9776-3fc4-43f3-85b2-51bfe815e575",
       "created_at": "2026-12-10T02:24:38.504Z",
       "comments": 2,
-      "likes": 8,
-      "plays": 70,
+      "likes": 10,
+      "plays": 109,
       "image": "https://cdn2.suno.ai/video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_cover_snapshot_0s_1796872180_image.jpeg",
-      "delta_comments": null,
-      "delta_likes": null,
-      "delta_plays": null
+      "delta_comments": 0,
+      "delta_likes": 2,
+      "delta_plays": 39
     },
     {
       "id": "4a0f114c-1e3f-4f7b-bdb1-b23da1d94c51",
@@ -615,7 +628,7 @@
       "plays": 69,
       "image": "https://cdn2.suno.ai/2cc28417-6f76-4b51-b06b-04a4fe9f47fc_16c8233b.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -637,11 +650,11 @@
       "url": "https://suno.com/song/f8d03603-cc34-4c13-b3c0-4d878a346790",
       "created_at": "2026-11-22T23:31:01.006Z",
       "comments": 0,
-      "likes": 40,
+      "likes": 42,
       "plays": 219,
       "image": "https://cdn2.suno.ai/8f46f7f1-2249-4759-8a58-2c609c2ae179.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 2,
       "delta_plays": 0
     },
     {
@@ -651,11 +664,11 @@
       "created_at": "2026-10-24T19:06:41.795Z",
       "comments": 0,
       "likes": 24,
-      "plays": 1218,
+      "plays": 1231,
       "image": "https://cdn2.suno.ai/video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_cover_snapshot_0s_1792873375_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 13
     },
     {
       "id": "cad766ea-7f71-4c11-b916-b7a38cc4f0e6",
@@ -724,8 +737,8 @@
     }
   ],
   "metrics_coverage": {
-    "comments": 55,
-    "likes": 55,
-    "plays": 55
+    "comments": 56,
+    "likes": 56,
+    "plays": 56
   }
 }
