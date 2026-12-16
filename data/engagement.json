@@ -4,8 +4,8 @@
   "discovery": "public profile API page 1, public profile API page 2, public profile API page 3",
   "profile": "https://suno.com/@p2n2",
   "catalogue_coverage": "Partial or unverified: Suno public pages are not guaranteed to expose every song",
-  "collected_at": "2026-12-16T02:58:09+00:00",
-  "songs_found": 57,
+  "collected_at": "2026-12-16T17:59:12+00:00",
+  "songs_found": 58,
   "songs": [
     {
       "id": "ed1673a8-f0ed-4cdb-a115-3d027729821b",
@@ -14,11 +14,11 @@
       "created_at": "2026-11-26T00:14:47.204Z",
       "comments": 30,
       "likes": 101,
-      "plays": 5927,
+      "plays": 6375,
       "image": "https://cdn2.suno.ai/video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_cover_snapshot_0s_1795654717_image.jpeg",
-      "delta_comments": 2,
-      "delta_likes": 4,
-      "delta_plays": 528
+      "delta_comments": 0,
+      "delta_likes": 0,
+      "delta_plays": 448
     },
     {
       "id": "f404821c-9432-46c2-845a-c76eb4aac67b",
@@ -30,8 +30,8 @@
       "plays": 1206,
       "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 3,
-      "delta_plays": 14
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "0b9daae7-25d3-4369-a8ab-25e12c288602",
@@ -40,11 +40,11 @@
       "created_at": "2026-09-19T22:28:48.897Z",
       "comments": 18,
       "likes": 63,
-      "plays": 7235,
+      "plays": 7261,
       "image": "https://cdn2.suno.ai/00e8ddfa-9d89-4d1b-9222-4d30202de991.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 53
+      "delta_plays": 26
     },
     {
       "id": "483cf6a3-34d8-4669-8989-de448cca4ac1",
@@ -56,8 +56,8 @@
       "plays": 316,
       "image": "https://cdn2.suno.ai/video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_cover_snapshot_0s_1793708389_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 4
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "56cdbe52-6e02-4a05-a4a7-346a16ddf815",
@@ -65,12 +65,12 @@
       "url": "https://suno.com/song/56cdbe52-6e02-4a05-a4a7-346a16ddf815",
       "created_at": "2026-12-02T02:39:14.821Z",
       "comments": 15,
-      "likes": 36,
-      "plays": 417,
+      "likes": 37,
+      "plays": 421,
       "image": "https://cdn2.suno.ai/video_upload_5582866c-5263-4166-892c-39c80f1c6b92_video_upload_5582866c-5263-4166-892c-39c80f1c6b92_cover_snapshot_0s_1796220131_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 2,
-      "delta_plays": 18
+      "delta_comments": 0,
+      "delta_likes": 1,
+      "delta_plays": 4
     },
     {
       "id": "4ebe236f-2c1f-481d-9666-d11e5155fac9",
@@ -82,8 +82,8 @@
       "plays": 412,
       "image": "https://cdn2.suno.ai/video_upload_d5a61697-50ab-427a-9603-362c843d9c59_video_upload_d5a61697-50ab-427a-9603-362c843d9c59_cover_snapshot_0s_1794190680_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 2,
-      "delta_plays": 3
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "f43e135a-307d-4066-ae99-ac7cfc67312c",
@@ -96,6 +96,19 @@
       "image": "https://cdn2.suno.ai/f43e135a-307d-4066-ae99-ac7cfc67312c_0d6ef2d5.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
+      "delta_plays": 0
+    },
+    {
+      "id": "50a3ab31-2b94-488f-852a-0462ee9a93a1",
+      "title": "Sugar Doll",
+      "url": "https://suno.com/song/50a3ab31-2b94-488f-852a-0462ee9a93a1",
+      "created_at": "2026-12-12T03:42:34.775Z",
+      "comments": 11,
+      "likes": 35,
+      "plays": 152,
+      "image": "https://cdn2.suno.ai/video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_cover_snapshot_0s_1797122478_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 2,
       "delta_plays": 0
     },
     {
@@ -121,7 +134,7 @@
       "plays": 258,
       "image": "https://cdn2.suno.ai/video_upload_0c933171-10cd-42bf-965d-8220da8998c7_video_upload_0c933171-10cd-42bf-965d-8220da8998c7_cover_snapshot_0s_1794443604_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 2,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -138,30 +151,17 @@
       "delta_plays": 0
     },
     {
-      "id": "50a3ab31-2b94-488f-852a-0462ee9a93a1",
-      "title": "Sugar Doll",
-      "url": "https://suno.com/song/50a3ab31-2b94-488f-852a-0462ee9a93a1",
-      "created_at": "2026-12-12T03:42:34.775Z",
-      "comments": 10,
-      "likes": 33,
-      "plays": 152,
-      "image": "https://cdn2.suno.ai/video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_cover_snapshot_0s_1797122478_image.jpeg",
-      "delta_comments": 2,
-      "delta_likes": 5,
-      "delta_plays": 10
-    },
-    {
       "id": "dd0da4e0-2f2c-403d-b977-8486967a96ce",
       "title": "Shadow",
       "url": "https://suno.com/song/dd0da4e0-2f2c-403d-b977-8486967a96ce",
       "created_at": "2026-12-06T01:00:21.029Z",
       "comments": 10,
-      "likes": 25,
-      "plays": 853,
+      "likes": 26,
+      "plays": 854,
       "image": "https://cdn2.suno.ai/video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_cover_snapshot_0s_1796685062_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 1,
-      "delta_plays": 15
+      "delta_plays": 1
     },
     {
       "id": "d6fd78a7-182a-4a50-b2cd-1adf033c5dc1",
@@ -174,7 +174,20 @@
       "image": "https://cdn2.suno.ai/video_upload_22103ca9-2b0c-4449-a904-737bec00e508_video_upload_22103ca9-2b0c-4449-a904-737bec00e508_cover_snapshot_0s_1797025536_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 9
+      "delta_plays": 0
+    },
+    {
+      "id": "5534856c-b46b-460c-bfd6-933c0dfd53af",
+      "title": "Fly My Arrow",
+      "url": "https://suno.com/song/5534856c-b46b-460c-bfd6-933c0dfd53af",
+      "created_at": "2026-12-11T00:51:07.538Z",
+      "comments": 9,
+      "likes": 27,
+      "plays": 197,
+      "image": "https://cdn2.suno.ai/video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_cover_snapshot_0s_1797029753_image.jpeg",
+      "delta_comments": 0,
+      "delta_likes": 1,
+      "delta_plays": 11
     },
     {
       "id": "ee1262ed-641b-4c84-a088-50a438b9ae62",
@@ -185,35 +198,35 @@
       "likes": 27,
       "plays": 279,
       "image": "https://cdn2.suno.ai/video_upload_d9935504-c5ec-4d98-86cd-63dfaa6e7190_video_upload_d9935504-c5ec-4d98-86cd-63dfaa6e7190_cover_snapshot_0s_1797214060_image.jpeg",
-      "delta_comments": 1,
+      "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
-    },
-    {
-      "id": "5534856c-b46b-460c-bfd6-933c0dfd53af",
-      "title": "Fly My Arrow",
-      "url": "https://suno.com/song/5534856c-b46b-460c-bfd6-933c0dfd53af",
-      "created_at": "2026-12-11T00:51:07.538Z",
-      "comments": 9,
-      "likes": 26,
-      "plays": 186,
-      "image": "https://cdn2.suno.ai/video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_cover_snapshot_0s_1797029753_image.jpeg",
-      "delta_comments": 2,
-      "delta_likes": 5,
-      "delta_plays": 9
+      "delta_plays": 0
     },
     {
       "id": "592a0052-c631-4908-86ff-6e8e24f2b9bd",
       "title": "Wa We Choo",
       "url": "https://suno.com/song/592a0052-c631-4908-86ff-6e8e24f2b9bd",
       "created_at": "2026-08-31T16:36:42.766Z",
-      "comments": 8,
-      "likes": 22,
+      "comments": 9,
+      "likes": 23,
       "plays": 199,
       "image": "https://cdn2.suno.ai/video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_cover_snapshot_0s_1796692347_image.jpeg",
-      "delta_comments": 0,
+      "delta_comments": 1,
       "delta_likes": 1,
-      "delta_plays": 14
+      "delta_plays": 0
+    },
+    {
+      "id": "aaae1608-b05a-463a-9a61-66b3729598f6",
+      "title": "Feel Di Tempericha Rise",
+      "url": "https://suno.com/song/aaae1608-b05a-463a-9a61-66b3729598f6",
+      "created_at": "2026-12-06T00:29:20.390Z",
+      "comments": 7,
+      "likes": 36,
+      "plays": 143,
+      "image": "https://cdn2.suno.ai/video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_cover_snapshot_0s_1796684151_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 1,
+      "delta_plays": 8
     },
     {
       "id": "df68b244-4b36-4e30-8573-385771bdba59",
@@ -225,8 +238,8 @@
       "plays": 2432,
       "image": "https://cdn2.suno.ai/video_upload_05872090-369c-4841-a1a7-3f6852abeb38_video_upload_05872090-369c-4841-a1a7-3f6852abeb38_cover_snapshot_0s_1793916110_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 6
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "ecbe2a65-cfd9-40d4-b948-07cbf70a8316",
@@ -238,8 +251,8 @@
       "plays": 560,
       "image": "https://cdn2.suno.ai/video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_cover_snapshot_0s_1793240249_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 15
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "fbca3be7-1884-4618-b1e1-d0b0f0fa6fba",
@@ -252,20 +265,7 @@
       "image": "https://cdn2.suno.ai/56a2bc2d-8e0a-44da-83b8-69157bcf0ddf.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
-    },
-    {
-      "id": "aaae1608-b05a-463a-9a61-66b3729598f6",
-      "title": "Feel Di Tempericha Rise",
-      "url": "https://suno.com/song/aaae1608-b05a-463a-9a61-66b3729598f6",
-      "created_at": "2026-12-06T00:29:20.390Z",
-      "comments": 6,
-      "likes": 35,
-      "plays": 135,
-      "image": "https://cdn2.suno.ai/video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_video_upload_83c2e55a-bf50-4d83-a9aa-2a2821147a72_cover_snapshot_0s_1796684151_image.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 16
+      "delta_plays": 0
     },
     {
       "id": "5602899c-9742-4fd1-9dfa-f1da55119983",
@@ -277,8 +277,8 @@
       "plays": 875,
       "image": "https://cdn2.suno.ai/video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_cover_snapshot_0s_1792919228_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 4
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "449f1f02-f02f-4a8b-86d4-164d19fe5cc1",
@@ -320,6 +320,19 @@
       "delta_plays": 0
     },
     {
+      "id": "c3138dcf-d555-48c7-8c7b-cf8001bced7b",
+      "title": "Approach",
+      "url": "https://suno.com/song/c3138dcf-d555-48c7-8c7b-cf8001bced7b",
+      "created_at": "2026-12-16T03:04:52.566Z",
+      "comments": 6,
+      "likes": 9,
+      "plays": 78,
+      "image": "https://cdn2.suno.ai/1b09c2da-eb4d-4f2f-8507-066559695c56.jpeg",
+      "delta_comments": null,
+      "delta_likes": null,
+      "delta_plays": null
+    },
+    {
       "id": "125b2fae-4cec-400b-a647-bf0f6d482101",
       "title": "Tonight Is Ours | Hadi Lila Dyalna | rmx",
       "url": "https://suno.com/song/125b2fae-4cec-400b-a647-bf0f6d482101",
@@ -342,7 +355,7 @@
       "plays": 1209,
       "image": "https://cdn2.suno.ai/ab85053a-ba8c-4c12-bd94-2fee69fe6541.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -365,11 +378,11 @@
       "created_at": "2026-08-22T23:53:37.331Z",
       "comments": 4,
       "likes": 34,
-      "plays": 2276,
+      "plays": 2277,
       "image": "https://cdn2.suno.ai/video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_cover_snapshot_0s_1794443784_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 1
     },
     {
       "id": "c2ff1f03-e28f-4c11-804a-022a05d45feb",
@@ -378,11 +391,11 @@
       "created_at": "2026-10-08T23:25:20.719Z",
       "comments": 4,
       "likes": 28,
-      "plays": 1415,
+      "plays": 1418,
       "image": "https://cdn2.suno.ai/c2ff1f03-e28f-4c11-804a-022a05d45feb_397d7f7d.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 6
+      "delta_plays": 3
     },
     {
       "id": "ead7bb84-6098-4e45-9219-cc3bd67422e6",
@@ -395,7 +408,7 @@
       "image": "https://cdn2.suno.ai/ead7bb84-6098-4e45-9219-cc3bd67422e6_a5fa1eb3.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 2
+      "delta_plays": 0
     },
     {
       "id": "0fcb527a-9d23-4a4a-be5c-0cca0ef70ac7",
@@ -408,6 +421,19 @@
       "image": "https://cdn2.suno.ai/video_upload_41a5fbe9-2dd8-4d1f-a5aa-a665c8086986_video_upload_41a5fbe9-2dd8-4d1f-a5aa-a665c8086986_cover_snapshot_0s_1794963988_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
+      "delta_plays": 0
+    },
+    {
+      "id": "bbcd9776-3fc4-43f3-85b2-51bfe815e575",
+      "title": "Twee Olijke Ganzen | Two Jolly Geese",
+      "url": "https://suno.com/song/bbcd9776-3fc4-43f3-85b2-51bfe815e575",
+      "created_at": "2026-12-10T02:24:38.504Z",
+      "comments": 4,
+      "likes": 20,
+      "plays": 158,
+      "image": "https://cdn2.suno.ai/video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_cover_snapshot_0s_1796872180_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -489,19 +515,6 @@
       "delta_plays": 0
     },
     {
-      "id": "bbcd9776-3fc4-43f3-85b2-51bfe815e575",
-      "title": "Twee Olijke Ganzen | Two Jolly Geese",
-      "url": "https://suno.com/song/bbcd9776-3fc4-43f3-85b2-51bfe815e575",
-      "created_at": "2026-12-10T02:24:38.504Z",
-      "comments": 3,
-      "likes": 19,
-      "plays": 158,
-      "image": "https://cdn2.suno.ai/video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_video_upload_ff2d1fca-8d0c-4ddc-8f21-de4cbfd4ff16_cover_snapshot_0s_1796872180_image.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 16
-    },
-    {
       "id": "e6c44ada-326e-4494-8011-adc6b636be42",
       "title": "I Wanted You ",
       "url": "https://suno.com/song/e6c44ada-326e-4494-8011-adc6b636be42",
@@ -550,8 +563,8 @@
       "plays": 629,
       "image": "https://cdn2.suno.ai/0bd3a167-930f-476d-a3ad-db656b5330fb_5a654a7b.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 4
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "bda7adec-d581-4bdc-a680-1f11c3794cde",
@@ -632,6 +645,19 @@
       "delta_plays": 0
     },
     {
+      "id": "fda163af-bdf8-4b50-93e7-59411cdf55c4",
+      "title": "Когда мои волосы были длинными (Remix)",
+      "url": "https://suno.com/song/fda163af-bdf8-4b50-93e7-59411cdf55c4",
+      "created_at": "2026-08-15T02:00:43.620Z",
+      "comments": 2,
+      "likes": 3,
+      "plays": 86,
+      "image": "https://cdn2.suno.ai/fda163af-bdf8-4b50-93e7-59411cdf55c4_543ab88c.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 0,
+      "delta_plays": 0
+    },
+    {
       "id": "2cc28417-6f76-4b51-b06b-04a4fe9f47fc",
       "title": "Follow The Signal (Jumbled)",
       "url": "https://suno.com/song/2cc28417-6f76-4b51-b06b-04a4fe9f47fc",
@@ -640,19 +666,6 @@
       "likes": 13,
       "plays": 69,
       "image": "https://cdn2.suno.ai/2cc28417-6f76-4b51-b06b-04a4fe9f47fc_16c8233b.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 0
-    },
-    {
-      "id": "fda163af-bdf8-4b50-93e7-59411cdf55c4",
-      "title": "Когда мои волосы были длинными (Remix)",
-      "url": "https://suno.com/song/fda163af-bdf8-4b50-93e7-59411cdf55c4",
-      "created_at": "2026-08-15T02:00:43.620Z",
-      "comments": 1,
-      "likes": 3,
-      "plays": 86,
-      "image": "https://cdn2.suno.ai/fda163af-bdf8-4b50-93e7-59411cdf55c4_543ab88c.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
       "delta_plays": 0
@@ -667,7 +680,7 @@
       "plays": 242,
       "image": "https://cdn2.suno.ai/8f46f7f1-2249-4759-8a58-2c609c2ae179.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -677,7 +690,7 @@
       "created_at": "2026-10-24T19:06:41.795Z",
       "comments": 0,
       "likes": 24,
-      "plays": 1238,
+      "plays": 1239,
       "image": "https://cdn2.suno.ai/video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_cover_snapshot_0s_1792873375_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
@@ -750,8 +763,8 @@
     }
   ],
   "metrics_coverage": {
-    "comments": 57,
-    "likes": 57,
-    "plays": 57
+    "comments": 58,
+    "likes": 58,
+    "plays": 58
   }
 }
