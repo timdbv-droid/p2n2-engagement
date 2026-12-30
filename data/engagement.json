@@ -4,8 +4,8 @@
   "discovery": "public profile API page 1, public profile API page 2, public profile API page 3, public profile API page 4",
   "profile": "https://suno.com/@p2n2",
   "catalogue_coverage": "Partial or unverified: Suno public pages are not guaranteed to expose every song",
-  "collected_at": "2026-12-29T15:49:01+00:00",
-  "songs_found": 66,
+  "collected_at": "2026-12-30T15:13:59+00:00",
+  "songs_found": 67,
   "songs": [
     {
       "id": "ed1673a8-f0ed-4cdb-a115-3d027729821b",
@@ -13,12 +13,12 @@
       "url": "https://suno.com/song/ed1673a8-f0ed-4cdb-a115-3d027729821b",
       "created_at": "2026-11-26T00:14:47.204Z",
       "comments": 33,
-      "likes": 111,
-      "plays": 6821,
+      "likes": 112,
+      "plays": 6825,
       "image": "https://cdn2.suno.ai/video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_video_upload_dea346a2-7004-4ab7-88a6-4db4512179e9_cover_snapshot_0s_1795654717_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 6
+      "delta_likes": 1,
+      "delta_plays": 4
     },
     {
       "id": "37963c58-aedd-4901-b170-64e8567edfce",
@@ -26,12 +26,12 @@
       "url": "https://suno.com/song/37963c58-aedd-4901-b170-64e8567edfce",
       "created_at": "2026-12-20T22:48:14.844Z",
       "comments": 22,
-      "likes": 44,
-      "plays": 626,
+      "likes": 45,
+      "plays": 630,
       "image": "https://cdn2.suno.ai/video_upload_bd6d18b4-b9ed-49d3-81b2-bdb377f4d991_video_upload_bd6d18b4-b9ed-49d3-81b2-bdb377f4d991_cover_snapshot_0s_1797866689_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
-      "delta_plays": 7
+      "delta_likes": 1,
+      "delta_plays": 4
     },
     {
       "id": "6345eb55-fe4d-4da4-b593-4e49229471c2",
@@ -39,12 +39,12 @@
       "url": "https://suno.com/song/6345eb55-fe4d-4da4-b593-4e49229471c2",
       "created_at": "2026-12-20T17:14:22.757Z",
       "comments": 21,
-      "likes": 41,
-      "plays": 206,
+      "likes": 44,
+      "plays": 215,
       "image": "https://cdn2.suno.ai/7b001512-07c5-44c6-9d39-4ecec02a975a.jpeg",
       "delta_comments": 0,
-      "delta_likes": -1,
-      "delta_plays": 0
+      "delta_likes": 3,
+      "delta_plays": 9
     },
     {
       "id": "f404821c-9432-46c2-845a-c76eb4aac67b",
@@ -57,7 +57,7 @@
       "image": "https://cdn2.suno.ai/video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_video_upload_74d13752-db64-409b-ab8c-97e999f25bc0_cover_snapshot_0s_1795217694_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "0b9daae7-25d3-4369-a8ab-25e12c288602",
@@ -66,11 +66,24 @@
       "created_at": "2026-09-19T22:28:48.897Z",
       "comments": 19,
       "likes": 68,
-      "plays": 7799,
+      "plays": 7947,
       "image": "https://cdn2.suno.ai/00e8ddfa-9d89-4d1b-9222-4d30202de991.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 19
+      "delta_plays": 148
+    },
+    {
+      "id": "27b106ad-833f-475b-a145-4af05f180a7b",
+      "title": "Fast Forward",
+      "url": "https://suno.com/song/27b106ad-833f-475b-a145-4af05f180a7b",
+      "created_at": "2026-10-17T22:01:59.819Z",
+      "comments": 17,
+      "likes": 42,
+      "plays": 312,
+      "image": "https://cdn2.suno.ai/video_upload_4784247f-a288-4901-b27f-bc6bc1d45491_video_upload_4784247f-a288-4901-b27f-bc6bc1d45491_cover_snapshot_0s_1798485113_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 1,
+      "delta_plays": 0
     },
     {
       "id": "483cf6a3-34d8-4669-8989-de448cca4ac1",
@@ -83,7 +96,7 @@
       "image": "https://cdn2.suno.ai/video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_video_upload_225621d3-86d9-415d-8da8-8d947de24ecb_cover_snapshot_0s_1793708389_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "c3138dcf-d555-48c7-8c7b-cf8001bced7b",
@@ -92,11 +105,11 @@
       "created_at": "2026-12-16T03:04:52.566Z",
       "comments": 17,
       "likes": 32,
-      "plays": 227,
+      "plays": 228,
       "image": "https://cdn2.suno.ai/video_upload_71572e07-3418-4136-a458-70b74d83771d_video_upload_71572e07-3418-4136-a458-70b74d83771d_cover_snapshot_0s_1797456015_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": -1,
-      "delta_plays": 0
+      "delta_likes": 0,
+      "delta_plays": 1
     },
     {
       "id": "56cdbe52-6e02-4a05-a4a7-346a16ddf815",
@@ -105,24 +118,11 @@
       "created_at": "2026-12-02T02:39:14.821Z",
       "comments": 16,
       "likes": 44,
-      "plays": 484,
+      "plays": 486,
       "image": "https://cdn2.suno.ai/video_upload_5582866c-5263-4166-892c-39c80f1c6b92_video_upload_5582866c-5263-4166-892c-39c80f1c6b92_cover_snapshot_0s_1796220131_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 1
-    },
-    {
-      "id": "27b106ad-833f-475b-a145-4af05f180a7b",
-      "title": "Fast Forward",
-      "url": "https://suno.com/song/27b106ad-833f-475b-a145-4af05f180a7b",
-      "created_at": "2026-10-17T22:01:59.819Z",
-      "comments": 16,
-      "likes": 41,
-      "plays": 312,
-      "image": "https://cdn2.suno.ai/video_upload_4784247f-a288-4901-b27f-bc6bc1d45491_video_upload_4784247f-a288-4901-b27f-bc6bc1d45491_cover_snapshot_0s_1798485113_image.jpeg",
-      "delta_comments": 1,
-      "delta_likes": 1,
-      "delta_plays": 9
+      "delta_likes": 0,
+      "delta_plays": 2
     },
     {
       "id": "50a3ab31-2b94-488f-852a-0462ee9a93a1",
@@ -131,11 +131,24 @@
       "created_at": "2026-12-12T03:42:34.775Z",
       "comments": 14,
       "likes": 45,
-      "plays": 238,
+      "plays": 242,
       "image": "https://cdn2.suno.ai/video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_video_upload_6056205e-b44f-48de-bdef-989ea0c20aeb_cover_snapshot_0s_1797122478_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": -1,
-      "delta_plays": 0
+      "delta_likes": 0,
+      "delta_plays": 4
+    },
+    {
+      "id": "06c6b090-3f5d-48ee-87d7-b25d3cad8d6c",
+      "title": "Water to Gold",
+      "url": "https://suno.com/song/06c6b090-3f5d-48ee-87d7-b25d3cad8d6c",
+      "created_at": "2026-12-25T00:57:00.577Z",
+      "comments": 14,
+      "likes": 33,
+      "plays": 176,
+      "image": "https://cdn2.suno.ai/video_upload_ea7481a1-7ec5-4d69-9ca1-f909e937c666_video_upload_ea7481a1-7ec5-4d69-9ca1-f909e937c666_cover_snapshot_0s_1798212317_image.jpeg",
+      "delta_comments": 0,
+      "delta_likes": 3,
+      "delta_plays": 20
     },
     {
       "id": "4ebe236f-2c1f-481d-9666-d11e5155fac9",
@@ -148,20 +161,7 @@
       "image": "https://cdn2.suno.ai/video_upload_d5a61697-50ab-427a-9603-362c843d9c59_video_upload_d5a61697-50ab-427a-9603-362c843d9c59_cover_snapshot_0s_1794190680_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
-    },
-    {
-      "id": "06c6b090-3f5d-48ee-87d7-b25d3cad8d6c",
-      "title": "Water to Gold",
-      "url": "https://suno.com/song/06c6b090-3f5d-48ee-87d7-b25d3cad8d6c",
-      "created_at": "2026-12-25T00:57:00.577Z",
-      "comments": 14,
-      "likes": 30,
-      "plays": 156,
-      "image": "https://cdn2.suno.ai/video_upload_ea7481a1-7ec5-4d69-9ca1-f909e937c666_video_upload_ea7481a1-7ec5-4d69-9ca1-f909e937c666_cover_snapshot_0s_1798212317_image.jpeg",
-      "delta_comments": 3,
-      "delta_likes": 2,
-      "delta_plays": 17
+      "delta_plays": 0
     },
     {
       "id": "f43e135a-307d-4066-ae99-ac7cfc67312c",
@@ -174,7 +174,7 @@
       "image": "https://cdn2.suno.ai/f43e135a-307d-4066-ae99-ac7cfc67312c_0d6ef2d5.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "d3658c85-b0d0-42e4-853f-f78f04624e22",
@@ -186,7 +186,7 @@
       "plays": 203,
       "image": "https://cdn2.suno.ai/video_upload_b42a1700-b03d-47cc-8596-6c680f7b45dd_video_upload_b42a1700-b03d-47cc-8596-6c680f7b45dd_cover_snapshot_0s_1797700458_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": -1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -208,11 +208,11 @@
       "url": "https://suno.com/song/5534856c-b46b-460c-bfd6-933c0dfd53af",
       "created_at": "2026-12-11T00:51:07.538Z",
       "comments": 11,
-      "likes": 32,
+      "likes": 33,
       "plays": 255,
       "image": "https://cdn2.suno.ai/video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_video_upload_100511b0-64bf-4f00-9dd2-04d570b2c9bd_cover_snapshot_0s_1797029753_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -222,11 +222,11 @@
       "created_at": "2026-12-06T01:00:21.029Z",
       "comments": 11,
       "likes": 27,
-      "plays": 916,
+      "plays": 924,
       "image": "https://cdn2.suno.ai/video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_video_upload_04bf1fbb-60ff-4a3b-b37b-63f6e2756157_cover_snapshot_0s_1796685062_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 3
+      "delta_plays": 8
     },
     {
       "id": "d6024f6b-2434-4769-9ba7-9dc216427244",
@@ -277,7 +277,7 @@
       "plays": 217,
       "image": "https://cdn2.suno.ai/video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_video_upload_e1b9ee4a-49f8-4c05-a08a-fbab42574f72_cover_snapshot_0s_1796692347_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": -1,
+      "delta_likes": 0,
       "delta_plays": 0
     },
     {
@@ -291,7 +291,7 @@
       "image": "https://cdn2.suno.ai/video_upload_05872090-369c-4841-a1a7-3f6852abeb38_video_upload_05872090-369c-4841-a1a7-3f6852abeb38_cover_snapshot_0s_1793916110_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "d6fd78a7-182a-4a50-b2cd-1adf033c5dc1",
@@ -304,7 +304,7 @@
       "image": "https://cdn2.suno.ai/video_upload_22103ca9-2b0c-4449-a904-737bec00e508_video_upload_22103ca9-2b0c-4449-a904-737bec00e508_cover_snapshot_0s_1797025536_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "aaae1608-b05a-463a-9a61-66b3729598f6",
@@ -325,11 +325,11 @@
       "url": "https://suno.com/song/0fc1f2b3-aa99-4475-b561-ef4d136913c9",
       "created_at": "2026-12-19T01:32:24.938Z",
       "comments": 8,
-      "likes": 30,
+      "likes": 31,
       "plays": 249,
       "image": "https://cdn2.suno.ai/video_upload_f289df11-3c32-48cd-a3f5-2353fc1d6fa0_video_upload_f289df11-3c32-48cd-a3f5-2353fc1d6fa0_cover_snapshot_0s_1797900993_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -356,7 +356,7 @@
       "image": "https://cdn2.suno.ai/video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_video_upload_42a10ddf-0d82-4020-bb59-993d13a700fd_cover_snapshot_0s_1793240249_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "3600770d-05e8-46c1-9193-8e0a518b864a",
@@ -364,12 +364,12 @@
       "url": "https://suno.com/song/3600770d-05e8-46c1-9193-8e0a518b864a",
       "created_at": "2026-12-20T12:26:48.157Z",
       "comments": 7,
-      "likes": 30,
-      "plays": 192,
+      "likes": 31,
+      "plays": 201,
       "image": "https://cdn2.suno.ai/video_upload_f027938f-756d-4cf1-aefe-74e543d26068_video_upload_f027938f-756d-4cf1-aefe-74e543d26068_cover_snapshot_0s_1797897351_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 1,
-      "delta_plays": 0
+      "delta_plays": 9
     },
     {
       "id": "93ebd212-ec3f-4204-aec9-2f3e0f369c30",
@@ -381,8 +381,8 @@
       "plays": 1225,
       "image": "https://cdn2.suno.ai/ab85053a-ba8c-4c12-bd94-2fee69fe6541.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 1
+      "delta_likes": 0,
+      "delta_plays": 0
     },
     {
       "id": "fbca3be7-1884-4618-b1e1-d0b0f0fa6fba",
@@ -408,7 +408,7 @@
       "image": "https://cdn2.suno.ai/video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_video_upload_cf6ad449-535d-4b79-8277-6b3bad44ba70_cover_snapshot_0s_1792919228_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "449f1f02-f02f-4a8b-86d4-164d19fe5cc1",
@@ -463,6 +463,32 @@
       "delta_plays": 0
     },
     {
+      "id": "6042a8ee-4fa0-4b7d-86c0-a4ff5d991108",
+      "title": "Cranes Are Too Early | Ранние журавли",
+      "url": "https://suno.com/song/6042a8ee-4fa0-4b7d-86c0-a4ff5d991108",
+      "created_at": "2026-12-29T03:33:17.597Z",
+      "comments": 6,
+      "likes": 18,
+      "plays": 87,
+      "image": "https://cdn2.suno.ai/12023893-90cd-4511-abf4-3e738b6ec4d2.jpeg",
+      "delta_comments": 2,
+      "delta_likes": 7,
+      "delta_plays": 31
+    },
+    {
+      "id": "852ad401-469c-43a6-b3d9-2ba889eeea51",
+      "title": "The Midnight Lab",
+      "url": "https://suno.com/song/852ad401-469c-43a6-b3d9-2ba889eeea51",
+      "created_at": "2026-09-18T22:33:03.177Z",
+      "comments": 5,
+      "likes": 20,
+      "plays": 199,
+      "image": "https://cdn2.suno.ai/video_upload_f806fbb9-81b4-4558-9e96-440098fbb733_video_upload_f806fbb9-81b4-4558-9e96-440098fbb733_cover_snapshot_0s_1798584432_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 0,
+      "delta_plays": 24
+    },
+    {
       "id": "6800819e-9647-4a80-aac8-a12a66dd25d2",
       "title": "°Under My Skin | rmx",
       "url": "https://suno.com/song/6800819e-9647-4a80-aac8-a12a66dd25d2",
@@ -508,11 +534,11 @@
       "created_at": "2026-08-22T23:53:37.331Z",
       "comments": 4,
       "likes": 35,
-      "plays": 2319,
+      "plays": 2322,
       "image": "https://cdn2.suno.ai/video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_video_upload_19196e67-4f44-440b-8e51-d592c3dff55d_cover_snapshot_0s_1794443784_image.jpeg",
       "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 6
+      "delta_likes": 0,
+      "delta_plays": 3
     },
     {
       "id": "ead7bb84-6098-4e45-9219-cc3bd67422e6",
@@ -525,7 +551,7 @@
       "image": "https://cdn2.suno.ai/ead7bb84-6098-4e45-9219-cc3bd67422e6_a5fa1eb3.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "c2ff1f03-e28f-4c11-804a-022a05d45feb",
@@ -534,11 +560,11 @@
       "created_at": "2026-10-08T23:25:20.719Z",
       "comments": 4,
       "likes": 28,
-      "plays": 1494,
+      "plays": 1502,
       "image": "https://cdn2.suno.ai/c2ff1f03-e28f-4c11-804a-022a05d45feb_397d7f7d.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 14
+      "delta_plays": 8
     },
     {
       "id": "0fcb527a-9d23-4a4a-be5c-0cca0ef70ac7",
@@ -562,19 +588,6 @@
       "likes": 24,
       "plays": 597,
       "image": "https://cdn2.suno.ai/4e37ff63-322a-4aae-b388-47b92bd1a4b0.jpeg",
-      "delta_comments": 0,
-      "delta_likes": 1,
-      "delta_plays": 1
-    },
-    {
-      "id": "852ad401-469c-43a6-b3d9-2ba889eeea51",
-      "title": "The Midnight Lab",
-      "url": "https://suno.com/song/852ad401-469c-43a6-b3d9-2ba889eeea51",
-      "created_at": "2026-09-18T22:33:03.177Z",
-      "comments": 4,
-      "likes": 20,
-      "plays": 175,
-      "image": "https://cdn2.suno.ai/7811b177-460a-4771-9d9f-d780f0cdaec9.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
       "delta_plays": 0
@@ -606,17 +619,17 @@
       "delta_plays": 0
     },
     {
-      "id": "6042a8ee-4fa0-4b7d-86c0-a4ff5d991108",
-      "title": "Cranes Are Too Early | Ранние журавли",
-      "url": "https://suno.com/song/6042a8ee-4fa0-4b7d-86c0-a4ff5d991108",
-      "created_at": "2026-12-29T03:33:17.597Z",
+      "id": "2b9b25d3-c105-46de-8af5-68b80bd60007",
+      "title": "tsam",
+      "url": "https://suno.com/song/2b9b25d3-c105-46de-8af5-68b80bd60007",
+      "created_at": "2026-12-21T11:32:23.648Z",
       "comments": 4,
-      "likes": 11,
-      "plays": 56,
-      "image": "https://cdn2.suno.ai/12023893-90cd-4511-abf4-3e738b6ec4d2.jpeg",
-      "delta_comments": null,
-      "delta_likes": null,
-      "delta_plays": null
+      "likes": 16,
+      "plays": 62,
+      "image": "https://cdn2.suno.ai/video_upload_0c6da0f9-df06-4b5a-9f09-4111b14d6b29_video_upload_0c6da0f9-df06-4b5a-9f09-4111b14d6b29_cover_snapshot_0s_1798505709_image.jpeg",
+      "delta_comments": 1,
+      "delta_likes": 5,
+      "delta_plays": 6
     },
     {
       "id": "e6c44ada-326e-4494-8011-adc6b636be42",
@@ -629,7 +642,7 @@
       "image": "https://cdn2.suno.ai/e6c44ada-326e-4494-8011-adc6b636be42_61aec338.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "a5e4a862-2c1b-42b8-a67a-8623e196eeb9",
@@ -668,7 +681,7 @@
       "image": "https://cdn2.suno.ai/0bd3a167-930f-476d-a3ad-db656b5330fb_5a654a7b.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
+      "delta_plays": 0
     },
     {
       "id": "c04ad0bb-2247-4977-a1e1-9adefe358436",
@@ -676,11 +689,11 @@
       "url": "https://suno.com/song/c04ad0bb-2247-4977-a1e1-9adefe358436",
       "created_at": "2026-09-10T23:24:29.721Z",
       "comments": 3,
-      "likes": 14,
+      "likes": 15,
       "plays": 184,
       "image": "https://cdn2.suno.ai/ca23dde9-c3ab-4e2f-aea6-0466f0bddbbd.jpeg",
       "delta_comments": 0,
-      "delta_likes": 0,
+      "delta_likes": 1,
       "delta_plays": 0
     },
     {
@@ -694,20 +707,7 @@
       "image": "https://cdn2.suno.ai/ea3cd02d-3cf4-4888-bee2-b625f6c16095_59b64f8a.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 1
-    },
-    {
-      "id": "2b9b25d3-c105-46de-8af5-68b80bd60007",
-      "title": "tsam",
-      "url": "https://suno.com/song/2b9b25d3-c105-46de-8af5-68b80bd60007",
-      "created_at": "2026-12-21T11:32:23.648Z",
-      "comments": 3,
-      "likes": 11,
-      "plays": 56,
-      "image": "https://cdn2.suno.ai/video_upload_0c6da0f9-df06-4b5a-9f09-4111b14d6b29_video_upload_0c6da0f9-df06-4b5a-9f09-4111b14d6b29_cover_snapshot_0s_1798505709_image.jpeg",
-      "delta_comments": null,
-      "delta_likes": null,
-      "delta_plays": null
+      "delta_plays": 0
     },
     {
       "id": "4a0f114c-1e3f-4f7b-bdb1-b23da1d94c51",
@@ -733,7 +733,7 @@
       "image": "https://cdn2.suno.ai/77f96be7-7af4-4240-b5bc-d6d9eb8b0ef8.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 8
+      "delta_plays": 0
     },
     {
       "id": "2cc28417-6f76-4b51-b06b-04a4fe9f47fc",
@@ -773,6 +773,19 @@
       "delta_comments": 0,
       "delta_likes": 0,
       "delta_plays": 0
+    },
+    {
+      "id": "2e91d78d-ccd4-4ff5-ba11-2e0e39fe1640",
+      "title": "Не Шекспир, не Петрарка",
+      "url": "https://suno.com/song/2e91d78d-ccd4-4ff5-ba11-2e0e39fe1640",
+      "created_at": "2026-12-30T04:38:47.596Z",
+      "comments": 1,
+      "likes": 9,
+      "plays": 62,
+      "image": "https://cdn2.suno.ai/2e91d78d-ccd4-4ff5-ba11-2e0e39fe1640_81c54c24.jpeg",
+      "delta_comments": null,
+      "delta_likes": null,
+      "delta_plays": null
     },
     {
       "id": "e7fe315d-62e7-4f38-a182-4ddf86f51b68",
@@ -850,7 +863,7 @@
       "image": "https://cdn2.suno.ai/video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_video_upload_1e917800-4ac2-4382-b0e5-0106a9b1ea0d_cover_snapshot_0s_1792873375_image.jpeg",
       "delta_comments": 0,
       "delta_likes": 0,
-      "delta_plays": 6
+      "delta_plays": 0
     },
     {
       "id": "cad766ea-7f71-4c11-b916-b7a38cc4f0e6",
@@ -867,8 +880,8 @@
     }
   ],
   "metrics_coverage": {
-    "comments": 66,
-    "likes": 66,
-    "plays": 66
+    "comments": 67,
+    "likes": 67,
+    "plays": 67
   }
 }
